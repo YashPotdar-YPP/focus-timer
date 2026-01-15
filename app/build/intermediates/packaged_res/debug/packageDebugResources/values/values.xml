@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="danger">#EF4444</color>
+    <color name="ic_launcher_background">#2563EB</color>
+    <color name="overlay_bg">#CC000000</color>
+    <color name="primary">#2563EB</color>
+    <color name="white">#FFFFFF</color>
+    <string name="accessibility_service_description">Monitors foreground app to block selected
+            ones during focus sessions
+        </string>
+    <string name="app_name">FocusTimer</string>
+    <string name="focus_timer">Focus Timer</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="remaining_prefix">Remaining: </string>
+    <string name="select_apps">Select Apps to Block</string>
+    <string name="start">Start</string>
+    <string name="stay_focused">Stay focused!
+This app is blocked until the timer ends.</string>
+    <string name="stop">Stop</string>
+    <style name="Theme.FocusTimer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+    </style>
+    <style name="Theme.FocusTimer.NoActionBar" parent="Theme.Material3.DayNight.NoActionBar"/>
+</resources>
